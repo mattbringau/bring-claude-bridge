@@ -4,5 +4,5 @@
   "tested_wp": "6.7",
   "requires_php": "7.4",
   "last_updated": "2026-04-06",
-  "changelog": "2.1.0: Added self-update system, DALL-E 3 image generation, image embed pipeline, improved brief logic with GSC gap analysis, fixed markdown code fence stripping, strengthened internal linking enforcement."
+  "changelog": "2.1.0: Initial release"
 }
